@@ -6,10 +6,10 @@ import styles from "./Comparative.module.css"; // CSS Modules
 
 const ComparativePage = () => {
   const images = [
-    "/icons/2.png",
-    "/icons/3.png",
-    "/icons/4.png",
-    "/icons/5.png",
+    "/icons/111.jpg",
+    "/icons/222.jpg",
+    "/icons/333.jpg",
+    "/icons/444.jpg",
   ];
 
   const [modalOpen, setModalOpen] = useState(false);
